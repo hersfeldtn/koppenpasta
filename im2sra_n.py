@@ -113,8 +113,23 @@ Appropriate values for standard resolutions:
 	T106:	 160
 	T127:	 192
 	T170:	 256
+You can use either the number on the left or the resolution name without the T (so for example you can use 21 or 32 for T21).
 Resolution: '''))
-	
+	if res == 21:
+		res = 32
+	elif res == 42:
+		res = 64
+	elif res == 63:
+		res = 96
+	elif res == 85:
+		res = 128
+	elif res == 106:
+		res = 160
+	elif res == 127:
+		res = 192
+	elif res == 170:
+		res = 256
+    	
 	debug = Prompt_bool('''
 Debug images
 Will produce following images:
